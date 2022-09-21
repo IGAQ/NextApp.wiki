@@ -18,6 +18,6 @@ yarn dev
 ```
 
 3. Visit the URL 👀  
-http://localhost:<PORT>  
+http://localhost:<PORT\>  
 For example:   
 http://localhost:3000
