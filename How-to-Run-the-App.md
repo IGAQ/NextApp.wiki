@@ -11,5 +11,13 @@ cd ./NextApp/igaq-next-app
 ```
 
 2. Install the Dependencies and Run! 🚀 
+```bash
+npm run dev
+# or
+yarn dev
+```
 
-3. Visit the URL 👀
+3. Visit the URL 👀  
+http://localhost:<PORT>  
+For example:   
+http://localhost:3000
