@@ -1,9 +1,14 @@
 ## Prerequisite
+* Having [Git](https://git-scm.com/downloads) Installed.
 * Having [Node.js](https://nodejs.org/en/) or [Yarn](https://yarnpkg.com/) installed.
 * Basic knowledge of bash (a shell) commands (e.g.: cd, ls, dir). 
 
 ## Run Steps
 1. Clone the repository & Go to the cloned directory 🌐
+```bash
+git clone https://github.com/IGAQ/NextApp.git
+cd ./NextApp/igaq-next-app
+```
 
 2. Install the Dependencies and Run! 🚀 
 
