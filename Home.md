@@ -1,5 +1,5 @@
-<img width="200" src="https://user-images.githubusercontent.com/91351130/192611546-2c79bd87-7de8-43b3-ae58-1e7b61a70243.png">
 
+![IGAQ_logo_new](https://user-images.githubusercontent.com/91351130/193711334-bc8010b9-ee14-4df6-9b9a-d44a5c8e29d8.png)
 
 # I Got A Queery 🏳️‍🌈
 
