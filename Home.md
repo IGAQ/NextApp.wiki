@@ -44,3 +44,4 @@ As always, we welcome diversity and do not discriminate against any age, race, o
 
 ## [Figma and Figjam](/IGAQ/NextApp/wiki/Figma-and-Figjam)
 ## [How to run the app](/IGAQ/NextApp/wiki/How-to-Run-the-App)
+## [How to run the app](/IGAQ/NextApp/wiki/How-to-Run-the-App)
