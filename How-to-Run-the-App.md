@@ -12,6 +12,7 @@ cd ./NextApp/igaq-next-app
 
 2. Install the Dependencies and Run! 🚀 
 ```bash
+npm i
 npm run dev
 ```
 
